@@ -1,9 +1,0 @@
-{
-  "name": "gradient-lab",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Animated gradient generator with PNG / SVG / video export",
-  "scripts": {
-    "start": "npx serve ."
-  }
-}
